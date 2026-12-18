@@ -1,7 +1,7 @@
 # <img src="https://cdn3.emoji.gg/emojis/7852-popurin-yay.gif" width="30px"> Happy to see you!
 
 <img align='right' src="https://pfps.gg/assets/banners/7899-mountains.gif" width="330">
-Hi, I’m a undergraduate computer science student from <b>Indonesia</b>
+Hi, I’m a <b>DEV</b>
 
 <p>👀 <strong>Always eager to expand my skills in web development</strong></p>
 <p>💻 <strong>Enthusiastically immersed in JavaScript and PHP</strong>, with a deep passion for building scalable, efficient applications using <strong>Laravel</strong> and <strong>Vue.js</strong></p>
